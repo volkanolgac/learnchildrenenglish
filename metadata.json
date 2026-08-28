@@ -1,0 +1,8 @@
+{
+  "name": "Learn Children English",
+  "description": "Eğlenceli İngilizce Öğrenme uygulamasıyla ilk temel 100 İngilizce kelimeyi öğren",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
